@@ -98,3 +98,4 @@ Portfolio page's "coming soon" section lists categories the shop could realistic
 - Meta tags, Open Graph, Twitter Cards, JSON-LD structured data, `robots.txt` and `sitemap.xml`.
 "# papa_fils_shop" 
 "# papa_fils_shop" 
+"# papa_fils_shop" 
