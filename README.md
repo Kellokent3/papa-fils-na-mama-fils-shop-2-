@@ -99,3 +99,4 @@ Portfolio page's "coming soon" section lists categories the shop could realistic
 "# papa_fils_shop" 
 "# papa_fils_shop" 
 "# papa_fils_shop" 
+"# papa-fils-shop" 
