@@ -96,3 +96,4 @@ Portfolio page's "coming soon" section lists categories the shop could realistic
 - No JS frameworks or heavy libraries — vanilla ES6 modules only.
 - Semantic HTML, alt text on every image, visible focus states, `prefers-reduced-motion` respected.
 - Meta tags, Open Graph, Twitter Cards, JSON-LD structured data, `robots.txt` and `sitemap.xml`.
+"# papa_fils_shop" 
